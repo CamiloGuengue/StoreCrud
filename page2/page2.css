@@ -1,0 +1,670 @@
+body {
+  padding-top: 70px; /* igual a la altura de tu top-bar */
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.top-bar {
+  width: 1440px;           /* ocupa todo el ancho de la pantalla */
+  height: 38px;          /* altura según tu diseño */
+  background-color: #000; /* negra */
+  position: fixed;       /* fija al top al hacer scroll */
+  top: 0;                /* pegada al borde superior */
+  left: 50%;
+  transform: translateX(-50%); /* centra el elemento completo */
+  z-index: 1000;         /* encima de otros elementos */
+
+  display: flex;           /* permite alinear elementos */
+  align-items: center;     /* centra verticalmente */
+  justify-content: center; /* centra horizontalmente */
+}
+
+.top-bar-text {
+  color: white;     /* texto blanco para verse sobre negro */
+  font-size: 16px;
+  font-weight: 500;
+  position: fixed;
+}
+.top-bar-link{
+    color: white;
+}
+.close-btn {
+  position: absolute;
+  right: 20px;           /* separa la X del borde derecho */
+  top: 50%;              /* centra verticalmente */
+  transform: translateY(-50%);
+  width: 20px;           /* ancho */
+  height: 20px;          /* alto */
+  font-size: 18px;       /* tamaño del símbolo */
+  cursor: pointer;
+  color: white;
+  opacity: 1;
+}
+
+/* Barra de navegación externa */
+.nav-bar {
+  width: 1440px;
+  height: 70px;
+  position: absolute;
+  top: 38px;             /* debajo de la top-bar */
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0;
+  z-index: 1000;
+}
+
+/* Contenedor interno del menú */
+.nav-container {
+  width: 1240px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  gap: 40px;           /* espacio entre enlaces */
+  margin-left: 10px;
+  flex-wrap: nowrap;
+}
+
+/* Links del menú */
+.nav-container a {
+  text-decoration: none;
+  color: #000;         /* color de texto negro, cambia si quieres */
+  font-size: 16px;
+  font-weight: 500;
+}
+#nav-tittle{
+  font-family: Lilita One;
+  font-weight: 1000;
+  font-style: Regular;
+  font-size: 33.45px;
+  /* leading-trim: CAP_HEIGHT; */
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+.search-box {
+  display: flex;
+  align-items: center;
+  width: 548px;
+  height: 48px;
+  border-radius: 62px;
+  padding: 12px 16px; /* top/bottom 12px, left/right 16px */
+  gap: 12px;          /* espacio entre lupa y input */
+  background-color: #f0f0f0; /* puedes ajustar */
+  opacity: 1;
+}
+
+.search-box .search-icon {
+  font-size: 18px; /* tamaño de la lupa */
+  color: #555;
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  background: transparent;
+  width: 100%;     /* ocupa el resto del contenedor */
+  font-size: 16px;
+}
+.nav-images {
+  display: flex;          /* coloca las imágenes en línea */
+  align-items: center;    /* centra verticalmente */
+  gap: 16px;              /* espacio entre ellas */
+}
+
+.menu-nav{
+font-family: Ubuntu;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+}
+.menu-nav{
+    margin-top: 75px;
+    margin-left: 340px;
+
+}
+#img1{
+  padding-left: 337px;
+  padding-top: 50px;
+}
+#img2{
+  padding-left: 337px;
+  padding-top: 10px;
+}
+#img3{
+  padding-left: 337px;
+  padding-top: 10px;
+}
+#img4{
+  padding-left: 550px;
+  margin-top: -600px;
+  
+}
+.texto1{
+font-family: Lilita One;
+font-weight: 400;
+font-style: Regular;
+font-size: 40px;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+
+
+  position: absolute;
+  padding-left: 1030px;
+  margin-top: -520px;
+}
+.calificacion{
+  position: absolute;
+  padding-left: 1030px;
+  margin-top: -455px;
+
+}
+.precio{
+  position: absolute;
+  padding-left: 1030px;
+  margin-top: -425px;
+}
+#preciocamisa{
+font-family: Lilita One;
+font-weight: 400;
+font-style: Regular;
+font-size: 32px;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+
+}
+.rebaja{
+font-family: Lilita One;
+font-weight: 400;
+font-style: Regular;
+font-size: 32px;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+text-decoration: line-through;
+color: #0000004D;
+}
+
+.texto2{
+  width: 500px;
+  overflow: hidden;
+  position: absolute;
+  left: 1030px;
+  top: 390px;
+}
+
+.texto2{
+font-family: Ubuntu;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 22px;
+letter-spacing: 0%;
+color: #00000099;
+
+}
+
+.texto2-1{
+  position: absolute;
+  left: 1030px;
+  top: 450px;
+
+}
+.texto2-1{
+font-family: Ubuntu;
+font-weight: 400;
+font-style: Regular;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #00000099;
+
+
+}
+.paletacolor{
+  position: absolute;
+  left: 1030px;
+  top: 490px;
+}
+.texto2-2{
+  position: absolute;
+  left: 1030px;
+  top: 555px;
+}
+.texto2-2{
+font-family: Ubuntu;
+font-weight: 400;
+font-style: Regular;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #00000099;
+
+}
+.botones-tamaño{
+  position: absolute;
+  display: flex;
+  gap: 20px;
+  left: 1025px;
+  top: 590px;
+}
+.btn-medidas{
+  width: fit-content;
+  height: 42px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;               /* si luego metes icono + texto */
+
+  padding: 12px 24px;      /* top/bottom 12, left/right 24 */
+  border-radius: 62px;     /* botón bien redondo */
+  opacity: 1;              /* totalmente visible */
+
+  border: none;
+  cursor: pointer;
+}
+
+.btn-medidas3{
+  width: fit-content;
+  height: 42px;
+  background-color: black;
+  color: white;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;               /* si luego metes icono + texto */
+
+  padding: 12px 24px;      /* top/bottom 12, left/right 24 */
+  border-radius: 62px;     /* botón bien redondo */
+  opacity: 1;              /* totalmente visible */
+
+  border: none;
+  cursor: pointer;
+
+}
+
+.botones-cantidad{
+  position: absolute;
+  display: flex;
+  gap: 20px;
+  left: 1025px;
+  top: 690px;
+
+}
+
+.btn-cantidad{
+font-family: Satoshi;
+font-weight: bold;
+font-style: Medium;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+
+.btn-cantidad{
+  width: 170px;
+  height: 52px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;               /* si luego metes icono + texto */
+
+  padding: 12px 24px;      /* top/bottom 12, left/right 24 */
+  border-radius: 62px;     /* botón bien redondo */
+  opacity: 1;              /* totalmente visible */
+
+  border: none;
+  cursor: pointer;
+
+}
+
+.btn-cantidad2{
+font-family: Satoshi;
+font-weight: bold;
+font-style: Medium;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+
+.btn-cantidad2{
+  width: 400px;
+  height: 52px;
+  background-color: black;
+  color: white;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;               /* si luego metes icono + texto */
+
+  padding: 12px 24px;      /* top/bottom 12, left/right 24 */
+  border-radius: 62px;     /* botón bien redondo */
+  opacity: 1;              /* totalmente visible */
+
+  border: none;
+  cursor: pointer;
+
+}
+.reseñas{
+  position: absolute;
+  left: 450px;
+  top: 850px;
+}
+.texto-columnas{
+  display: flex;
+  flex-direction: row;
+  gap: 300px;
+}
+.texto-col1{
+font-family: Ubuntu;
+font-weight: bold;
+font-style: Regular;
+font-size: 20px;
+line-height: 22px;
+letter-spacing: 0%;
+color: #00000099;
+;
+}
+.texto-col2{
+font-family: Satoshi;
+font-weight: bold;
+font-style: Medium;
+font-size: 20px;
+line-height: 22px;
+letter-spacing: 0%;
+text-align: center;
+color: black;
+text-decoration: underline;
+
+}
+
+.texto-reseñas-cantidad{
+  position: absolute;
+  left: -100px;
+  top: 80px;
+
+}
+.texto-reseña{
+font-family: Lilita One;
+font-weight: bold;
+font-style: Regular;
+font-size: 24px;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+
+}
+.cantidad-reseñas{
+font-family: Ubuntu;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 22px;
+letter-spacing: 0%;
+color: #00000099;
+
+}
+
+.botones-reseñas{
+  display: flex;
+  position: absolute;
+  left: 870px;
+  top: -10px;
+  gap: 25px;
+
+
+}
+.imagenbtn{
+  width: 48px;
+  height: 48px;
+  
+
+  display: flex;
+  align-items: center;
+  justify-content: center; /* extremos */
+
+  padding: 16px 20px;  /* top/bottom 16, left/right 20 */
+  border-radius: 62px;
+  opacity: 1;
+
+  border: none;
+  cursor: pointer;
+}
+.btn-reseña{
+  width: 120px;
+  height: 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 16px 20px;   /* top/bottom 16, left/right 20 */
+  border-radius: 62px;
+  opacity: 1;
+
+  border: none;
+  cursor: pointer;
+}
+.btn-reseña2{
+  width: 166px;
+  height: 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 16px 20px;   /* top/bottom 16, left/right 20 */
+  border-radius: 62px;
+  opacity: 1;
+  background-color: #000;
+  color: white;
+
+  border: none;
+  cursor: pointer;
+}
+.imagenes-reseñas{
+  position: absolute;
+  left: -865px;
+  top: 100px;
+}
+
+.imagenes-reseñas{
+
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+
+}
+
+.contenedor-btn-final{
+  position: absolute;
+  left: -360px;
+  top: 950px;
+}
+.btn-final{
+width: 230;
+height: 52;
+top: 1762px;
+left: 605px;
+border-radius: 62px;
+border-width: 1px;
+padding-top: 16px;
+padding-right: 54px;
+padding-bottom: 16px;
+padding-left: 54px;
+gap: 12px;
+opacity: 1;
+background-color: white;
+
+}
+
+.galeria-final{
+  position: absolute;
+  left: 780px;
+  top: 1980px;
+}
+.titulo-galeria-final{
+font-family: Lilita One;
+font-weight: bold;
+font-style: Regular;
+font-size: 48px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+vertical-align: middle;
+
+}
+.imagenes-galeria-final{
+  position: absolute;
+  left: -420px;
+  top: 100px;
+}
+
+.imagenes-galeria-final{
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+
+}
+.texto-imagenes-final{
+font-family: Lilita One;
+font-weight: bold;
+font-style: Regular;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+
+
+}
+.precio-galeria-final{
+font-family: Lilita One;
+font-weight: bold;
+font-style: Regular;
+font-size: 24px;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+
+
+}
+
+.descuento-final{
+font-family: Lilita One;
+font-weight: bold;
+font-style: Regular;
+font-size: 24px;
+
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+text-decoration: line-through;
+color:#00000066;
+;
+
+
+}
+.cuadro3{
+width: 100%;
+height: 589;
+opacity: 1;
+top: 3781px;
+left: -1px;
+}
+.cuadro3{
+  background-color: #F0F0F0;
+;
+}
+.cuadro3{
+  position: absolute;
+  top: 2650px;
+}
+.franja-negra-cuadro3{
+  background: #000;
+  padding: 32px;
+  border-radius: 20px;      /* opcional */
+  /* si la franja es angosta, esto limita y centra */
+  width: min(1100px, 100%);
+  margin: 0 auto;
+  transform: translateY(-50%);
+}
+
+.titulo-franja-cuadro3{
+  position: relative;
+  top: 20px;  /* prueba 8px, 12px, 20px */
+  color: #fff;
+  text-align: left;
+  padding-left: 32px;   /* ajusta 16px, 24px, 40px... */
+  padding-right: 450px;  /* para que quede parejo */
+}
+
+/* ESTE es tu "text-box" */
+.campo-correo{
+  width: 380px;             /* cámbialo (500px, 600px...) */
+  height: 40px;             /* cámbialo */
+  border-radius: 62px;
+  padding: 12px 16px;
+  gap: 12px;
+  opacity: 1;
+  margin-left: 650px;
+  margin-top: -60px;
+
+  display: flex;
+  align-items: center;
+
+  background: #fff;         /* para que se vea el campo */
+  box-sizing: border-box;   /* para respetar width/height con padding */
+}
+
+/* El input debe estirarse */
+.campo-correo input{
+  flex: 1;
+  min-width: 0;             /* clave en flex para que se ajuste bien */
+  border: none;
+  outline: none;
+  font-size: 16px;
+}
+.btn-suscribirse{
+  width: 380px;             /* cámbialo (500px, 600px...) */
+  height: 40px;             /* cámbialo */
+  border-radius: 62px;
+  padding: 12px 16px;
+  border-radius: 62px;
+  border: 1px solid #fff;
+  background: #fff;
+  color: #000;
+  cursor: pointer;
+  margin-left: 650px;
+  margin-top: 20px;
+}
+
+.imagen-fondo{
+  margin-left: 340px;
+  margin-top: 0px;
+}
+
+.fondo-top-titulo{
+  margin-top: 50px;
+  margin-left: 340px;
+}
+.imagen-fondo-top{
+  margin-top: -45px;
+  margin-left: 1155px;
+}
+
+
