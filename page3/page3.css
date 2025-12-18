@@ -1,0 +1,250 @@
+body {
+  padding-top: 70px; /* igual a la altura de tu top-bar */
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.top-bar {
+  width: 1440px;           /* ocupa todo el ancho de la pantalla */
+  height: 38px;          /* altura según tu diseño */
+  background-color: #000; /* negra */
+  position: fixed;       /* fija al top al hacer scroll */
+  top: 0;                /* pegada al borde superior */
+  left: 50%;
+  transform: translateX(-50%); /* centra el elemento completo */
+  z-index: 1000;         /* encima de otros elementos */
+
+  display: flex;           /* permite alinear elementos */
+  align-items: center;     /* centra verticalmente */
+  justify-content: center; /* centra horizontalmente */
+}
+
+.top-bar-text {
+  color: white;     /* texto blanco para verse sobre negro */
+  font-size: 16px;
+  font-weight: 500;
+  position: fixed;
+}
+.top-bar-link{
+    color: white;
+}
+.close-btn {
+  position: absolute;
+  right: 20px;           /* separa la X del borde derecho */
+  top: 50%;              /* centra verticalmente */
+  transform: translateY(-50%);
+  width: 20px;           /* ancho */
+  height: 20px;          /* alto */
+  font-size: 18px;       /* tamaño del símbolo */
+  cursor: pointer;
+  color: white;
+  opacity: 1;
+}
+
+/* Barra de navegación externa */
+.nav-bar {
+  width: 1440px;
+  height: 70px;
+  position: absolute;
+  top: 38px;             /* debajo de la top-bar */
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0;
+  z-index: 1000;
+}
+
+/* Contenedor interno del menú */
+.nav-container {
+  width: 1240px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  gap: 40px;           /* espacio entre enlaces */
+  margin-left: 10px;
+  flex-wrap: nowrap;
+}
+
+/* Links del menú */
+.nav-container a {
+  text-decoration: none;
+  color: #000;         /* color de texto negro, cambia si quieres */
+  font-size: 16px;
+  font-weight: 500;
+}
+#nav-tittle{
+  font-family: Lilita One;
+  font-weight: 1000;
+  font-style: Regular;
+  font-size: 33.45px;
+  /* leading-trim: CAP_HEIGHT; */
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+.search-box {
+  display: flex;
+  align-items: center;
+  width: 548px;
+  height: 48px;
+  border-radius: 62px;
+  padding: 12px 16px; /* top/bottom 12px, left/right 16px */
+  gap: 12px;          /* espacio entre lupa y input */
+  background-color: #f0f0f0; /* puedes ajustar */
+  opacity: 1;
+}
+
+.search-box .search-icon {
+  font-size: 18px; /* tamaño de la lupa */
+  color: #555;
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  background: transparent;
+  width: 100%;     /* ocupa el resto del contenedor */
+  font-size: 16px;
+}
+.nav-images {
+  display: flex;          /* coloca las imágenes en línea */
+  align-items: center;    /* centra verticalmente */
+  gap: 16px;              /* espacio entre ellas */
+}
+
+.menu-nav{
+font-family: Ubuntu;
+font-weight: bold;
+font-style: Regular;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+}
+.menu-nav{
+    margin-top: 75px;
+    margin-left: 340px;
+}
+.home{
+    color: #00000099;
+}
+.cart{
+    color: black;
+}
+.titulo-cart{
+    position: absolute;
+    left: 340px;
+    top: 200px;
+
+}
+.titulo-cart{
+font-family: Lilita One;
+font-weight: bold;
+font-style: Regular;
+font-size: 40px;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+}
+.galeria-flex-column{
+    position: absolute;
+    left: 350px;
+    top: 280px;
+}
+.contenedor-galeria1{
+    display: flex;
+    flex-direction: column;
+    gap: 40px   ;
+}
+
+.titulo-informacion{
+width: 220px;
+font-family: Lilita One;
+font-weight: bold;
+font-style: Regular;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+
+}
+.titulo-informacion2{
+width: 220px;
+font-family: Lilita One;
+font-weight: bold;
+font-style: Regular;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+
+}
+.informacion{
+    color: #00000099;
+
+}
+.titulo{
+font-family: Ubuntu;
+font-weight: bold;
+font-style: Regular;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #000;
+
+}
+.precio{
+position: absolute;
+top: 90px;
+font-family: Lilita One;
+font-weight: bold;
+font-style: Regular;
+font-size: 24px;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+
+}
+
+
+.contenedor-informacion{
+    position: absolute;
+    left: 150px;
+    top: 5px;
+}
+.btn-cantidad{
+    position: absolute;
+    top: 90px;
+    left: 500px;
+  width: 126px;
+  height: 44px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;               /* si luego metes icono + texto */
+
+  padding: 12px 24px;      /* top/bottom 12, left/right 24 */
+  border-radius: 62px;     /* botón bien redondo */
+  opacity: 1;              /* totalmente visible */
+
+  border: none;
+  cursor: pointer;
+
+}
+.basura-red{
+    position: absolute;
+    left: 600px;
+    top: 7px;
+}
+
+.contenedor-informacion2{
+    position: absolute;
+    left: 150px;
+    top: 165px;
+}
+
